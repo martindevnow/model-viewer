@@ -1,0 +1,9 @@
+services:
+  web:
+    image: jidoukaidanki/model-viewer-frontend:latest
+    ports:
+      - "6969:3000"
+  server:
+    image: jidoukaidanki/model-viewer-backend:latest
+    ports:
+      - "6868:3001"
